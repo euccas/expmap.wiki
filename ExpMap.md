@@ -6,3 +6,5 @@ Topics:
 * [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
 * [GoLang](https://github.com/euccas/ExpMap/wiki/GoLang)
 * [Linux](https://github.com/euccas/ExpMap/wiki/Linux)
+* [CS101](https://github.com/euccas/ExpMap/wiki/CS101)
+* [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
