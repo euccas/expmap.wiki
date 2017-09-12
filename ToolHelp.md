@@ -1,0 +1,1 @@
+Notepad++ has a JSON Viewer plugin, can be used to view JSON files/strings.
