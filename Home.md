@@ -1,11 +1,16 @@
 Welcome to the ExpMap wiki!
 
 Topics:
-* [C++](https://github.com/euccas/ExpMap/wiki/CppLang)
 * [CMake](https://github.com/euccas/ExpMap/wiki/CMake)
-* [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
+* [Jenkins](https://github.com/euccas/ExpMap/wiki/Jenkins)
+* [Perforce](https://github.com/euccas/ExpMap/wiki/Perforce)
+* [Git](https://github.com/euccas/ExpMap/wiki/Git)
+* [C++](https://github.com/euccas/ExpMap/wiki/CppLang)
 * [GoLang](https://github.com/euccas/ExpMap/wiki/GoLang)
+* [Python](https://github.com/euccas/ExpMap/wiki/Python)
 * [Linux](https://github.com/euccas/ExpMap/wiki/Linux)
+* [Bash](https://github.com/euccas/ExpMap/wiki/Bash)
+* [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
 * [CS101](https://github.com/euccas/ExpMap/wiki/CS101)
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
