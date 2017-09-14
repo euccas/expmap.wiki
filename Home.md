@@ -12,6 +12,7 @@ Topics:
 * [Bash](https://github.com/euccas/ExpMap/wiki/Bash)
 * [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
 * [CS101](https://github.com/euccas/ExpMap/wiki/CS101)
+* [Operating System](https://github.com/euccas/ExpMap/wiki/OS)
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
 * [Tool Helps](https://github.com/euccas/ExpMap/wiki/ToolHelp)
