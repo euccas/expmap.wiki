@@ -21,6 +21,14 @@ The uint{bit}_t types are used when you need an exact-width ingeter, such as wri
 
 ```unsigned int``` types are cross-platform, but ```uint{bit}_t``` types are not.
 
+## strcpy vs memcpy
+
+- Behavior difference: ```strcpy``` stops when it encounters a ```NULL``` or ```'\0'```
+- Performance difference: ```memcpy``` is usually more efficient than ```strcpy```, which must scan the data it copies
+
+
+***
+
 # MSVC (Microsoft Visual C++) Notes
 
 ## Which files need be committed to version control in a MSVC project?
