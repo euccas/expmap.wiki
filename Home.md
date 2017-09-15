@@ -16,3 +16,4 @@ Topics:
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
 * [Tool Helps](https://github.com/euccas/ExpMap/wiki/ToolHelp)
+* [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
