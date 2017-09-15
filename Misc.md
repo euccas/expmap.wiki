@@ -1,5 +1,9 @@
 # Miscellaneous stuff I found useful
 
+## Software Licenses: GPL, MIT, BSD
+
+![Free software licenses](https://github.com/euccas/ExpMap/blob/master/images/free_software_licenses.png)
+
 ## What to learn from Open Source projects code ?
 
 Read an article from Medium [https://medium.freecodecamp.org/what-i-learned-from-reading-the-redux-source-code-836793a48768?gi=400de0af871e](here: What I learned from reading the Redux source code).
