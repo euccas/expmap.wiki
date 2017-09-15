@@ -1,7 +1,3 @@
-# Readings and Trainings
-
-* [ [ Read ] Writing Solid code: 125 Suggestions to Improve Your C Program (Chinese 中文) ](https://github.com/euccas/ExpMap/wiki/Read-125_C_Tips)
-
 # C++ Language Notes
 
 ## unsigned int types
