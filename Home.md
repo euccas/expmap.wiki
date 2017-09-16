@@ -1,20 +1,32 @@
 Welcome to the ExpMap wiki!
 
 Topics:
-* [CMake](https://github.com/euccas/ExpMap/wiki/CMake)
-* [Jenkins](https://github.com/euccas/ExpMap/wiki/Jenkins)
-* [Perforce](https://github.com/euccas/ExpMap/wiki/Perforce)
-* [Git](https://github.com/euccas/ExpMap/wiki/Git)
+
+## Software Development and Programming Languages
 * [C++](https://github.com/euccas/ExpMap/wiki/CppLang)
 * [GoLang](https://github.com/euccas/ExpMap/wiki/GoLang)
 * [Python](https://github.com/euccas/ExpMap/wiki/Python)
 * [Linux](https://github.com/euccas/ExpMap/wiki/Linux)
 * [Bash](https://github.com/euccas/ExpMap/wiki/Bash)
 * [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
+* [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
+
+## Engineering Tools
+* [CMake](https://github.com/euccas/ExpMap/wiki/CMake)
+* [Jenkins](https://github.com/euccas/ExpMap/wiki/Jenkins)
+* [Perforce](https://github.com/euccas/ExpMap/wiki/Perforce)
+* [Git](https://github.com/euccas/ExpMap/wiki/Git)
+
+## Software Engineering Infrastructure
+* [Code Generation](https://github.com/euccas/ExpMap/wiki/CodeGeneration)
+* [Google GTAC](https://github.com/euccas/ExpMap/wiki/GoogleGTAC)
+
+## Computer Science
 * [CS101](https://github.com/euccas/ExpMap/wiki/CS101)
 * [Operating System](https://github.com/euccas/ExpMap/wiki/OS)
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
+
+## IDEs and Other Tools
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
-* [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
 * [Tool Helps](https://github.com/euccas/ExpMap/wiki/ToolHelp)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
