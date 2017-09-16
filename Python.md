@@ -21,3 +21,9 @@ elif len(comment_lines) == 1:
   if not comment_lines[0].isspace():
     added_comment += line(indent_level, "/* {0} */".format(comment_lines[0].rstrip()))
 ```
+
+```
+if any(r["good"] for r in info["fruits"]):
+  content += line(1, "switch (fruits)")
+  content += line(1, "{")
+```
