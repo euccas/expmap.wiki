@@ -27,6 +27,7 @@ Welcome to the ExpMap wiki!
 * [CS101](https://github.com/euccas/ExpMap/wiki/CS101)
 * [Operating System](https://github.com/euccas/ExpMap/wiki/OS)
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
+* [Parallel Programming](https://github.com/euccas/ExpMap/wiki/ParallelProgramming)
 
 ## IDEs and Other Tools
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
