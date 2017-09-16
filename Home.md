@@ -15,5 +15,6 @@ Topics:
 * [Operating System](https://github.com/euccas/ExpMap/wiki/OS)
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
+* [Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
 * [Tool Helps](https://github.com/euccas/ExpMap/wiki/ToolHelp)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
