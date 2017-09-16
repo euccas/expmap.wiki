@@ -1,6 +1,6 @@
 Welcome to the ExpMap wiki!
 
-Topics:
+**Topics**
 
 ## Software Development and Programming Languages
 * [C++](https://github.com/euccas/ExpMap/wiki/CppLang)
@@ -16,6 +16,8 @@ Topics:
 * [Jenkins](https://github.com/euccas/ExpMap/wiki/Jenkins)
 * [Perforce](https://github.com/euccas/ExpMap/wiki/Perforce)
 * [Git](https://github.com/euccas/ExpMap/wiki/Git)
+* [Gradle](https://github.com/euccas/ExpMap/wiki/Gradle)
+* [Chef](https://github.com/euccas/ExpMap/wiki/Chef)
 
 ## Software Engineering Infrastructure
 * [Code Generation](https://github.com/euccas/ExpMap/wiki/CodeGeneration)
