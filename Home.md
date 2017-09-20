@@ -34,7 +34,5 @@ Welcome to the ExpMap wiki!
 ## IDEs and Other Tools
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
 * [Tool Helps](https://github.com/euccas/ExpMap/wiki/ToolHelp)
+* [Fonts](https://github.com/euccas/ExpMap/wiki/Fonts)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
-
-## Design Related
-* [Typefaces](https://github.com/euccas/ExpMap/wiki/TypeFaces)
