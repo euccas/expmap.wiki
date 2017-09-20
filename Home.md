@@ -1,3 +1,5 @@
+# ExpMap Wiki
+
 Welcome to the ExpMap wiki!
 
 **Topics**
@@ -33,3 +35,6 @@ Welcome to the ExpMap wiki!
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
 * [Tool Helps](https://github.com/euccas/ExpMap/wiki/ToolHelp)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
+
+## Design Related
+* [Typefaces](https://github.com/euccas/ExpMap/wiki/TypeFaces)
