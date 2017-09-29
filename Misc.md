@@ -15,3 +15,9 @@ Read an article from Medium [https://medium.freecodecamp.org/what-i-learned-from
 * How does it handle warnings and errors?
 * How does the code improve performance?
 * Any package management tool?
+
+## Online Regular Expression Editor
+
+* [https://regex101.com](Regex101, with code generator)
+* [http://rubular.com/](Rubular)
+* [https://pythex.org/](Pythex)
