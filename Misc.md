@@ -6,7 +6,7 @@
 
 ## What to learn from Open Source projects code ?
 
-Read an article from Medium [https://medium.freecodecamp.org/what-i-learned-from-reading-the-redux-source-code-836793a48768?gi=400de0af871e](here: What I learned from reading the Redux source code).
+Read an article from Medium [here: What I learned from reading the Redux source code](https://medium.freecodecamp.org/what-i-learned-from-reading-the-redux-source-code-836793a48768?gi=400de0af871e).
 
 * Does the code use any Lint tool?
 * Native Methods
@@ -18,6 +18,6 @@ Read an article from Medium [https://medium.freecodecamp.org/what-i-learned-from
 
 ## Online Regular Expression Editor
 
-* [https://regex101.com](Regex101, with code generator)
-* [http://rubular.com/](Rubular)
-* [https://pythex.org/](Pythex)
+* [Regex101, with code generator](https://regex101.com)
+* [Rubular](http://rubular.com/)
+* [Pythex](https://pythex.org/)
