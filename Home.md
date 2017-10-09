@@ -36,3 +36,6 @@ Welcome to the ExpMap wiki!
 * [Tool Helps](https://github.com/euccas/ExpMap/wiki/ToolHelp)
 * [Fonts](https://github.com/euccas/ExpMap/wiki/Fonts)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
+
+## Reading
+* [CC189](https://github.com/euccas/ExpMap/wiki/CC189)
