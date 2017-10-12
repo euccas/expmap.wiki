@@ -39,3 +39,4 @@ Welcome to the ExpMap wiki!
 
 ## Reading
 * [CC189](https://github.com/euccas/ExpMap/wiki/CC189)
+* [125 Suggestions to Improve your C Program (in Chinese)](https://github.com/euccas/ExpMap/wiki/C125Tips_zh)
