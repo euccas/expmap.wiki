@@ -12,6 +12,7 @@ Race condition could happen: the moment when checking is performed, the file doe
 
 One way to avoid the race condition is action first and use exception to handle the unexpected situation.
 
+
 ## Built-in functions: any, all
 
 ```
@@ -26,4 +27,9 @@ elif len(comment_lines) == 1:
 if any(r["good"] for r in info["fruits"]):
   content += line(1, "switch (fruits)")
   content += line(1, "{")
+```
+
+## String Format
+
+```
 ```
