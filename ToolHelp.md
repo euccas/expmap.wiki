@@ -1,1 +1,13 @@
+## Jupyter
+
+Install Python2 kernel.
+
+```
+python2 -m pip install ipykernel
+python2 -m ipykernel install --user
+```
+
+http://ipython.readthedocs.io/en/stable/install/kernel_install.html
+
+## Notepad++
 Notepad++ has a JSON Viewer plugin, can be used to view JSON files/strings.
