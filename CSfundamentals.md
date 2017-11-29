@@ -1,4 +1,4 @@
-# Computer Science Basics
+# Computer Science Fundamentals
 
 ## Bits and Bytes
 
