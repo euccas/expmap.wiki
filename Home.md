@@ -4,14 +4,14 @@ Welcome to the ExpMap wiki!
 
 **Topics**
 
-## Software Development and Programming Languages
+## Software Development & Programming Languages
 * [C++](https://github.com/euccas/ExpMap/wiki/CppLang)
-* [GoLang](https://github.com/euccas/ExpMap/wiki/GoLang)
 * [Python](https://github.com/euccas/ExpMap/wiki/Python)
 * [Linux](https://github.com/euccas/ExpMap/wiki/Linux)
 * [Bash](https://github.com/euccas/ExpMap/wiki/Bash)
 * [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
 * [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
+* [Golang](https://github.com/euccas/ExpMap/wiki/GoLang)
 
 ## Engineering Tools
 * [CMake](https://github.com/euccas/ExpMap/wiki/CMake)
