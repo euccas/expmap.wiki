@@ -25,3 +25,19 @@ The uint{bit}_t types are used when you need an exact-width ingeter, such as wri
 
 - Behavior difference: ```strcpy``` stops when it encounters a ```NULL``` or ```'\0'```
 - Performance difference: ```memcpy``` is usually more efficient than ```strcpy```, which must scan the data it copies
+
+## How to check stack collapsing issue around arrays at runtime?
+
+When accessing an index in array which is out of the array's index range, sometimes C/C++ won't give you error message telling you the access is out of range. This happens when the stack memory collapses. You may only observe such errors when finding other pointer's address is changed, which is not supposed to change.
+
+Such issues can be avoided if we check if accessing is out of range at runtime. 
+
+One method is overloading the ```[]``` operation of the array.
+In the overloaded function, first check if the index is out of range (by comparing with array's length, for example).
+
+If using a vector, such out of range issue can be reported.
+
+
+
+
+
