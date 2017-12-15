@@ -37,7 +37,7 @@ In the overloaded function, first check if the index is out of range (by compari
 
 If using a vector, such out of range issue can be reported.
 
-
+![Visual Studio reports vector out of range error](https://github.com/euccas/ExpMap/blob/master/images/vc_vector_out_of_range.png)
 
 
 
