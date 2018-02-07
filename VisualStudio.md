@@ -40,5 +40,9 @@ File types should NOT be committed to version control:
 Reference: [Stack Overflow: Which Visual C++ file types should be committed to version control?
 ](https://stackoverflow.com/questions/3922660/which-visual-c-file-types-should-be-committed-to-version-control)
 
+## Project Configurations
 
+### Control multi-process build
+
+###
 
