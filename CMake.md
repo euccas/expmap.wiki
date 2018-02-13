@@ -120,3 +120,19 @@ C_DEFINES =  -DNDEBUG
 References:
 - [Difference between add-compile-options and set CMAKE-CXX-FLAGS](https://stackoverflow.com/questions/39501481/difference-between-add-compile-options-and-setcmake-cxx-flags)
 
+## CMake MSVC Version
+
+Reference: [MSVC_VERSION](https://cmake.org/cmake/help/latest/variable/MSVC_VERSION.html)
+
+```
+1200      = VS  6.0
+1300      = VS  7.0
+1310      = VS  7.1
+1400      = VS  8.0 (v80 toolset)
+1500      = VS  9.0 (v90 toolset)
+1600      = VS 10.0 (v100 toolset)
+1700      = VS 11.0 (v110 toolset)
+1800      = VS 12.0 (v120 toolset)
+1900      = VS 14.0 (v140 toolset)
+1910-1919 = VS 15.0 (v141 toolset)
+```
