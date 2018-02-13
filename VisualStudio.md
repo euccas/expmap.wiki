@@ -1,5 +1,17 @@
 # Microsoft Visual Studio
 
+## MSBuild Commands
+
+* Output to log file, with timestamp information
+```
+msbuild.exe /fl /flp:logfile=MyBuildOutput.log;ShowTimestamp
+```
+
+* Parallel build (between multiple projects)
+```
+msbuild.exe BuildInParallel=true /m
+```
+
 ## How to use Visual Studio 2015 Profiler
 
 * Youtube video: [Visual Studio 2015 Profiler (MS Build Conference)](https://www.youtube.com/watch?v=NVCSuzFPzEM)
