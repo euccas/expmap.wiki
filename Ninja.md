@@ -11,6 +11,7 @@ Reference: [ninja-build.org](https://ninja-build.org/)
 * Generating project files
 ```
 CMake -G Ninja
+CMake -G Ninja -DCMAKE_MAKE_PROGRAM=/path/to/ninja
 ```
 
 * Build Ninja
