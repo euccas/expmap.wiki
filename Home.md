@@ -22,6 +22,7 @@ Welcome to the ExpMap wiki!
 * [Gradle](https://github.com/euccas/ExpMap/wiki/Gradle)
 * [Jenkins](https://github.com/euccas/ExpMap/wiki/Jenkins)
 * [Chef](https://github.com/euccas/ExpMap/wiki/Chef)
+* [Ninja](https://github.com/euccas/ExpMap/wiki/Ninja)
 
 ## Software Engineering Infrastructure
 * [Code Generation](https://github.com/euccas/ExpMap/wiki/CodeGeneration)
