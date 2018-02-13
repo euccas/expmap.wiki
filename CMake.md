@@ -12,20 +12,19 @@ Exception: IF
 
 ```IF A```, not ```IF ${A}```
 
-### Common CMake Commands
+## CMake Commands
 
-#### PROJECT
+### PROJECT
 
 ```
 PROJECT(projectname [CXX] [C] [Java])
 ```
 
-pre-defined variable by cmake:
+Pre-defined variable by cmake:
 * PROJECT_BINARY_DIR
 * PROJECT_SOURCE_DIR
 
-#### SET
-
+### SET
 ```
 SET(VAR [VALUE] [CACHE TYPE DOCSTRING [FORCE]])
 SET(SRC_LIST main.c)
@@ -33,7 +32,6 @@ SET(SRC_LIST main.c t1.c t2.c)
 ```
 
 改变保存binary的目录:
-
 ```
 SET(EXECUTABLE_OUTPUT_PATH ${PROJECT_BINARY_DIR}/bin)
 SET(LIBRARY_OUTPUT_PATH ${PROJECT_BINARY_DIR}/lib)
@@ -41,14 +39,12 @@ SET(LIBRARY_OUTPUT_PATH ${PROJECT_BINARY_DIR}/lib)
 
 应该把这两条指令写在工程的CMakeLists.txt还是src目录下的CMakeLists.txt? 把握一个简单的原则，在哪里ADD_EXECUTABLE或ADD_LIBRARY，如果需要改变目标存放路径，就在哪里加入上述的定义。
 
-#### ADD_EXECUTABLE
-
+### ADD_EXECUTABLE
 ```
 ADD_EXECUTABLE(hello ${SRC_LIST})
 ```
 
-#### ADD_LIBRARY
-
+### ADD_LIBRARY
 ```
 ADD_LIBRARY(libname [SHARED|STATIC|MODULE] [EXCLUDE_FROM_ALL] source1 source2 ... sourceN)
 ```
@@ -60,8 +56,7 @@ ADD_LIBRARY(libname [SHARED|STATIC|MODULE] [EXCLUDE_FROM_ALL] source1 source2 ..
 - STATIC，静态库
 - MODULE，在使用dyld的系统有效，如果不支持dyld，则被当作SHARED对待。
 
-#### MESSAGE
-
+### MESSAGE
 ```
 MESSAGE(<mode> "variable is:" ${myVariable})
 MESSAGE(STATUS "variable is:" ${myVariable})
@@ -87,7 +82,7 @@ Mute messages:
 SET(CLEAR_MESSAGE 1)
 ```
 
-#### ADD_COMPILE_OPTIONS, ADD_DEFINITIONS
+### ADD_COMPILE_OPTIONS, ADD_DEFINITIONS
 
 ADD_COMPILE_OPTIONS
 - Add the options to all targets within the directory and its sub-directories. It's handy if you have a library in a directory and you want to add options to all the targets related to the library, but unrelated to all other targets.
