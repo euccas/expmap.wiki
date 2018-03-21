@@ -40,3 +40,6 @@ Read an article from Medium [here: What I learned from reading the Redux source 
 | 95% | 20   | 1/(1-95%) |
 | 99% | 100  | 1/(1-99%) |
 | 99.5% | 200 | 1/(1-99.5% |
+
+Reduced Time: (T'-T)/T = T'/T - 1 = R
+Speedup: V'/V = T/T' = 1/(1 + R)
