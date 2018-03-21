@@ -21,3 +21,22 @@ Read an article from Medium [here: What I learned from reading the Redux source 
 * [Regex101, with code generator](https://regex101.com)
 * [Rubular](http://rubular.com/)
 * [Pythex](https://pythex.org/)
+
+## Reduced Time vs. Speedup
+
+| Reduced Time| Speedup | Computation
+|:-------:|:----:|:--------:|
+| 10% | 1.11 | 1/(1-10%) |
+| 15% | 1.18 | 1/(1-15%) |
+| 20% | 1.25 | 1/(1-20%) |
+| 30% | 1.43 | 1/(1-30%) |
+| 40% | 1.67 | 1/(1-40%) |
+| 50% | 2.0  | 1/(1-50%) |
+| 60% | 2.5  | 1/(1-60%) |
+| 70% | 3.33 | 1/(1-70%) |
+| 80% | 5    | 1/(1-80%) |
+| 85% | 6.67 | 1/(1-85%) |
+| 90% | 10   | 1/(1-90%) | 
+| 95% | 20   | 1/(1-95%) |
+| 99% | 100  | 1/(1-99%) |
+| 99.5% | 200 | 1/(1-99.5% |
