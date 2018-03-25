@@ -41,5 +41,5 @@ Welcome to the ExpMap wiki!
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
 
 ## Reading Notes
-* [Architecture of Open Source Applications - I](https://github.com/euccas/ExpMap/wiki/Read-AOSA-I)
+* [Architecture of Open Source Applications](https://github.com/euccas/ExpMap/wiki/Read-AOSA-I)
 
