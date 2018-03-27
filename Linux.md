@@ -23,5 +23,28 @@ Or you can use ```printf``` command instead.
 
     printf "%s\n" *.txt
 
+# LSF Common Commands
+
+* bsub  -  Submit jobs
+
+```
+bsub sleep 100
+```
+
+* bjobs  -  Display job details
+
+```
+bjobs -l <jobid>    # show current status of your job
+bjobs -lp <jobid>
+bjobs -a            # display current and recently finished jobs
+bjobs -u username -l    # display all jobs for user "username" in the detailed long format  
+```
+
+* bacct  -  Display accounting statistics
+
+```
+bacct -l <jobid>    # display job statistics, including MEM, SWAP, CPU_T, etc.
+```
+
 
 
