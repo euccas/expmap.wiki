@@ -41,5 +41,6 @@ Welcome to the ExpMap wiki!
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
 
 ## Reading Notes
+* [Continuous Delivery](https://github.com/euccas/ExpMap/wiki/Read-CD)
 * [Architecture of Open Source Applications](https://github.com/euccas/ExpMap/wiki/Read-AOSA)
 
