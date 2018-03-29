@@ -44,4 +44,6 @@ Welcome to the ExpMap wiki!
 ## Reading Notes
 * [Continuous Delivery](https://github.com/euccas/ExpMap/wiki/Read-CD)
 * [Architecture of Open Source Applications](https://github.com/euccas/ExpMap/wiki/Read-AOSA)
+* [Effective Modern C++](https://github.com/euccas/ExpMap/wiki/Read-EffectiveCpp)
+* [Design Distributed Systems](https://github.com/euccas/ExpMap/wiki/Read-DDS)
 
