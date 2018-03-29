@@ -31,6 +31,7 @@ Welcome to the ExpMap wiki!
 ## Computer Science
 * [CS101](https://github.com/euccas/ExpMap/wiki/CS101)
 * [Operating System](https://github.com/euccas/ExpMap/wiki/OS)
+* [Data Structures](https://github.com/euccas/ExpMap/wiki/DataStructure)
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 * [Parallel Programming](https://github.com/euccas/ExpMap/wiki/ParallelProgramming)
 
