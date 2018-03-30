@@ -41,9 +41,3 @@ Welcome to the ExpMap wiki!
 * [Fonts](https://github.com/euccas/ExpMap/wiki/Fonts)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
 
-## Reading Notes
-* [Continuous Delivery](https://github.com/euccas/ExpMap/wiki/Read-CD)
-* [Architecture of Open Source Applications](https://github.com/euccas/ExpMap/wiki/Read-AOSA)
-* [Effective Modern C++](https://github.com/euccas/ExpMap/wiki/Read-EffectiveCpp)
-* [Design Distributed Systems](https://github.com/euccas/ExpMap/wiki/Read-DDS)
-
