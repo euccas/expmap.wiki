@@ -3,7 +3,7 @@
 ## MSBuild Commands
 
 * Output to log file, with timestamp information
-```
+```java
 msbuild.exe /fl /flp:logfile=MyBuildOutput.log;ShowTimestamp
 ```
 
