@@ -20,3 +20,10 @@ prompt $t$g
 2. Enter the keyboard shortcut Ctrl+F. Altenatively, click the “Find” menu and select “Find a Handle or DLL”.
 3. A search dialog box will open.
 4. Type in the name (substring) of the locked file or other file of interest.
+
+## Generate a time stamp with Batch
+
+```
+set stamp=%DATE:~-4%_%DATE:~4,2%_%DATE:~7,2%_%TIME:~0,2%_%TIME:~3,2%_%TIME:~6,2%
+# 2018_06_12_14_59_12
+```
