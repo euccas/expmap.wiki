@@ -15,5 +15,9 @@ Run bash command in Jupyter notebook
 !head small_data/fha_by_tract.csv
 ```
 
+### Shortcuts
+* Show function help doc: Shift + Tab
+* Show function list (auto-complete): Ctrl + Tab
+
 ## Notepad++
 Notepad++ has a JSON Viewer plugin, can be used to view JSON files/strings.
