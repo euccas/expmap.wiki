@@ -30,7 +30,7 @@ As of Release 2000.1, Perforce expands the following keywords in text+k (ktext) 
 * $Revision$
 * $Author$
 
-# p4 annotate and filelog
+# p4 annotate
 
 Print all lines of file.c, each line preceded by the revision that introduced that line into the file.
 ```
