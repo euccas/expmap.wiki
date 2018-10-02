@@ -15,3 +15,18 @@
 - p4 changes -m1 ...#have # list the current latest change in the local
 - p4 changes -c <client> # list the changes of the specified p4 client
 
+# p4 RCS keywords
+[Perforce Knowledge Base: Using RCS keywords](https://community.perforce.com/s/article/3482)
+
+Files of Perforce type text+k or text+ko can have RCS-style keyword strings inserted in them.
+
+As of Release 2000.1, Perforce expands the following keywords in text+k (ktext) files:
+* $Id$
+* $Header$
+* $Date$
+* $DateTime$
+* $Change$
+* $File$
+* $Revision$
+* $Author$
+
