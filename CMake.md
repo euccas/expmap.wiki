@@ -2,20 +2,8 @@
 1. open source
 2. 跨平台，并可生成native编译配置文件，在Linux/Unix平台，生成makefile，在MacOS平台，可以生成xcode，在Windows平台，可以生成MSVC的工程文件。
 
-## CMake Usages
-
-### Variable in CMake
-
-variable: ${} -- 引用变量
-
-Exception: IF
-
-```IF A```, not ```IF ${A}```
-
-## CMake Commands
-
+## CMake Command
 ### PROJECT
-
 ```
 PROJECT(projectname [CXX] [C] [Java])
 ```
@@ -115,8 +103,25 @@ C_DEFINES =  -DNDEBUG
 References:
 - [Difference between add-compile-options and set CMAKE-CXX-FLAGS](https://stackoverflow.com/questions/39501481/difference-between-add-compile-options-and-setcmake-cxx-flags)
 
-## CMake MSVC Version
+## CMake Variables
+### IF
+variable: ${} -- 引用变量
 
+Exception: IF
+
+```IF A```, not ```IF ${A}```
+
+### OS
+```
+    if (WIN32)
+        message("For MSVC")
+    else()
+        message("For GCC")
+        ADD_DEFINITIONS(-std=gnu++11)
+    endif()
+```
+
+### MSVC Version
 Reference: [MSVC_VERSION](https://cmake.org/cmake/help/latest/variable/MSVC_VERSION.html)
 
 ```
