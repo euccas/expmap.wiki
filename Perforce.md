@@ -53,3 +53,10 @@ p4 annotate -ac
 p4 annotate -ai
 ```
 
+## Cherry Pick
+The workflow of integrating selected versions between different branches is called Cherry Pick. You basically restrict the base and contributors.
+
+```
+p4 integ //source_depot_path/...@CHANGE,CHANGE  //target_depot_path/...
+p4 integ //source_depot_path/...#VERSION,#VERSION  //target_depot_path/...
+```
