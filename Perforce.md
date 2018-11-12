@@ -62,3 +62,17 @@ p4 integ //source_depot_path/...@CHANGE,@CHANGE  //target_depot_path/...
 p4 integ //source_depot_path/...#VERSION,VERSION  //target_depot_path/...
 p4 integ //source_depot_path/...#VERSION,#VERSION  //target_depot_path/...
 ```
+
+## Find files locally changed but not "p4 edit" or "p4 add"
+When you have some files changed locally, but you didn't touch them with "p4 edit" or "p4 add", you can use the ```p4 diff```command to find the locally changed files.
+```
+p4 diff -f -sa
+```
+
+* -f: force the diff
+* -sa: set display option. Show only the names of opened files that are different from the revision in the depot, or are missing.
+* -sb: Show only the names of files opened for integrate that have been resolved, but that have been modified after being resolved.
+* -sd: Show only the names of unopened files that are missing from the client workspace, but present in the depot.
+* -sl file: Every unopened file is compared with the depot, and listed with a status of same, diff, or missing. If you use the -f option together with the -sl option, files that are open for edit are also compared and their status is listed.
+
+
