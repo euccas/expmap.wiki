@@ -47,6 +47,7 @@ Speedup: V'/V = T/T' = 1/(1 + R)
 ```
 
 ## Power of 2
+```
 1 GB = 1024 MB = 1024 * 1024 KB = 1024 * 1024 * 1024 Byte
 1 GB = 2^10 MB = 2^20 KB = 2^30 Byte
 1 GB = 0b1000000000000000000000000000000 Byte
@@ -67,3 +68,5 @@ Speedup: V'/V = T/T' = 1/(1 + R)
 1 MB = 2^10 Byte
 1 MB = 0b10000000000 Byte
 1 MB = 0x400 Byte
+```
+
