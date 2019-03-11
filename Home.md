@@ -36,10 +36,14 @@ Welcome to the ExpMap wiki!
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 * [Parallel Programming](https://github.com/euccas/ExpMap/wiki/ParallelProgramming)
 
-## Misc Tools, IDEs, everything else
-* [Vocabulary](https://github.com/euccas/ExpMap/wiki/Vocabulary)
-* [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
+## IDEs and Tools
 * [Tool Help](https://github.com/euccas/ExpMap/wiki/ToolHelp)
+* [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
+* [VS Code](https://github.com/euccas/ExpMap/wiki/VSCode)
+* [Slack](https://github.com/euccas/ExpMap/wiki/Slack)
+
+## Everything else
+* [Vocabulary](https://github.com/euccas/ExpMap/wiki/Vocabulary)
 * [Fonts](https://github.com/euccas/ExpMap/wiki/Fonts)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
 
