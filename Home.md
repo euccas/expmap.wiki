@@ -39,7 +39,6 @@ Welcome to the ExpMap wiki!
 ## IDEs and Tools
 * [Tool Help](https://github.com/euccas/ExpMap/wiki/ToolHelp)
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
-* [VS Code](https://github.com/euccas/ExpMap/wiki/VSCode)
 * [Slack](https://github.com/euccas/ExpMap/wiki/Slack)
 
 ## Everything else
