@@ -2,6 +2,8 @@
 
 Welcome to the ExpMap wiki!
 
+**Note: All contents here are being moved to Confluence [euccas.atlassian.net](https://euccas.atlassian.net/l/c/9UTfzLrq) (requires login to view the space). I will maintain ExpMap there as of May 2020.**
+
 **Topics**
 
 ## Software Development & Programming Languages
