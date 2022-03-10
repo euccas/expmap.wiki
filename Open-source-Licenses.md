@@ -1,6 +1,4 @@
-# Miscellaneous stuff I found useful
-
-## Software Licenses: GPL, MIT, BSD
+# Software Licenses: GPL, MIT, BSD
 
 ![Free software licenses](https://github.com/euccas/ExpMap/blob/master/images/free_software_licenses.png)
 
