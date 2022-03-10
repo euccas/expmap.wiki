@@ -1,5 +1,7 @@
 ## My Favorite Toolkit
 
+* [asciinema](https://asciinema.org/): Record and share terminal sessions.
+
 ### Online Regular Expression Editor
 
 * [Regex101, with code generator](https://regex101.com)
