@@ -1,1 +1,0 @@
-* [Named Pipe](https://en.wikipedia.org/wiki/Named_pipe)
