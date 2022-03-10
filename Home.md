@@ -4,27 +4,32 @@ Welcome to the ExpMap wiki!
 
 **Topics**
 
-## Software Development & Programming Languages
+## IDEs and Tools
+* [Tool Help](https://github.com/euccas/ExpMap/wiki/ToolHelp)
+* [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
+* [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
+* [Slack](https://github.com/euccas/ExpMap/wiki/Slack)
+
+## Programming
 * [C++](https://github.com/euccas/ExpMap/wiki/CppLang)
 * [Python](https://github.com/euccas/ExpMap/wiki/Python)
 * [Golang](https://github.com/euccas/ExpMap/wiki/GoLang)
 * [Bash](https://github.com/euccas/ExpMap/wiki/Bash)
 * [GCC](https://github.com/euccas/ExpMap/wiki/GCC)
 * [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
-* [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
 * [OS Linux](https://github.com/euccas/ExpMap/wiki/Linux)
 * [OS Windows](https://github.com/euccas/ExpMap/wiki/OS-Windows)
 
 ## Engineering Tools
-* [Perforce](https://github.com/euccas/ExpMap/wiki/Perforce)
 * [Git](https://github.com/euccas/ExpMap/wiki/Git)
+* [Perforce](https://github.com/euccas/ExpMap/wiki/Perforce)
 * [CMake](https://github.com/euccas/ExpMap/wiki/CMake)
 * [Gradle](https://github.com/euccas/ExpMap/wiki/Gradle)
 * [Jenkins](https://github.com/euccas/ExpMap/wiki/Jenkins)
 * [Chef](https://github.com/euccas/ExpMap/wiki/Chef)
 * [Ninja](https://github.com/euccas/ExpMap/wiki/Ninja)
 
-## Software Engineering Infrastructure
+## Engineering Infrastructure
 * [Code Generation](https://github.com/euccas/ExpMap/wiki/CodeGeneration)
 * [Google GTAC](https://github.com/euccas/ExpMap/wiki/GoogleGTAC)
 
@@ -34,11 +39,6 @@ Welcome to the ExpMap wiki!
 * [Data Structures](https://github.com/euccas/ExpMap/wiki/DataStructure)
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 * [Parallel Programming](https://github.com/euccas/ExpMap/wiki/ParallelProgramming)
-
-## IDEs and Tools
-* [Tool Help](https://github.com/euccas/ExpMap/wiki/ToolHelp)
-* [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
-* [Slack](https://github.com/euccas/ExpMap/wiki/Slack)
 
 ## Everything else
 * [Vocabulary](https://github.com/euccas/ExpMap/wiki/Vocabulary)
