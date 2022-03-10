@@ -16,12 +16,6 @@ Read an article from Medium [here: What I learned from reading the Redux source 
 * How does the code improve performance?
 * Any package management tool?
 
-## Online Regular Expression Editor
-
-* [Regex101, with code generator](https://regex101.com)
-* [Rubular](http://rubular.com/)
-* [Pythex](https://pythex.org/)
-
 ## Reduced Time vs. Speedup
 
 | Reduced Time| Speedup | Computation
