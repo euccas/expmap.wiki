@@ -40,7 +40,7 @@ Welcome to the ExpMap wiki!
 
 ## Everything else
 * [Fonts](https://github.com/euccas/ExpMap/wiki/Fonts)
-* [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
+* [Open Source Licenses](https://github.com/euccas/ExpMap/wiki/Open-source-Licenses)
 * [Power of 2](https://github.com/euccas/ExpMap/wiki/Power-of-Two)
 * [Reduced time vs. Speedup](https://github.com/euccas/expmap/wiki/Reduced-Time-vs-Speedup)
 
