@@ -42,5 +42,5 @@ Welcome to the ExpMap wiki!
 * [Vocabulary](https://github.com/euccas/ExpMap/wiki/Vocabulary)
 * [Fonts](https://github.com/euccas/ExpMap/wiki/Fonts)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
-* [Power of 2](https://github.com/euccas/ExpMap/wiki/PowerOfTwo)
+* [Power of 2](https://github.com/euccas/ExpMap/wiki/Power-of-Two)
 
