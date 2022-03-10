@@ -39,8 +39,8 @@ Welcome to the ExpMap wiki!
 * [Graphics](https://github.com/euccas/ExpMap/wiki/Graphics)
 
 ## Everything else
-* [Vocabulary](https://github.com/euccas/ExpMap/wiki/Vocabulary)
 * [Fonts](https://github.com/euccas/ExpMap/wiki/Fonts)
 * [Misc.](https://github.com/euccas/ExpMap/wiki/Misc)
 * [Power of 2](https://github.com/euccas/ExpMap/wiki/Power-of-Two)
+* [Reduced time vs. Speedup](https://github.com/euccas/expmap/wiki/Reduced-Time-vs-Speedup)
 
