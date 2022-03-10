@@ -5,7 +5,7 @@ Welcome to the ExpMap wiki!
 **Topics**
 
 ## IDEs and Tools
-* [Tool Help](https://github.com/euccas/ExpMap/wiki/ToolHelp)
+* [Toolkit](https://github.com/euccas/ExpMap/wiki/Toolkit)
 * [Vim](https://github.com/euccas/ExpMap/wiki/Vim)
 * [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
 * [Slack](https://github.com/euccas/ExpMap/wiki/Slack)
