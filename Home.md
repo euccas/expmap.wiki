@@ -12,7 +12,6 @@ Welcome to the ExpMap wiki!
 * [GCC](https://github.com/euccas/ExpMap/wiki/GCC)
 * [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
 * [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
-* [Profiling](https://github.com/euccas/ExpMap/wiki/Profiling)
 * [OS-Linux](https://github.com/euccas/ExpMap/wiki/Linux)
 * [OS-Windows](https://github.com/euccas/ExpMap/wiki/OS-Windows)
 
