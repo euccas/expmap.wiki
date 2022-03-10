@@ -28,8 +28,3 @@ if any(r["good"] for r in info["fruits"]):
   content += line(1, "switch (fruits)")
   content += line(1, "{")
 ```
-
-## String Format
-
-```
-```
