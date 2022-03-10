@@ -12,8 +12,8 @@ Welcome to the ExpMap wiki!
 * [GCC](https://github.com/euccas/ExpMap/wiki/GCC)
 * [GDB](https://github.com/euccas/ExpMap/wiki/GDB)
 * [Microsoft Visual Studio](https://github.com/euccas/ExpMap/wiki/VisualStudio)
-* [OS-Linux](https://github.com/euccas/ExpMap/wiki/Linux)
-* [OS-Windows](https://github.com/euccas/ExpMap/wiki/OS-Windows)
+* [OS Linux](https://github.com/euccas/ExpMap/wiki/Linux)
+* [OS Windows](https://github.com/euccas/ExpMap/wiki/OS-Windows)
 
 ## Engineering Tools
 * [Perforce](https://github.com/euccas/ExpMap/wiki/Perforce)
